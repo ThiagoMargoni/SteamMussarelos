@@ -224,6 +224,13 @@
       "download": "https://drive.google.com/file/d/1Sel-EdPYL-aAWdsXomIYm3YFzOl5Axkr/view",
       "icon": "icons/raft.png",
       "executable": "Raft.exe"
+    },
+    {
+      "name": "Finals Week",
+      "version": "2.3.0",
+      "download": "https://drive.google.com/file/d/1Y9whADWtA-W59a11aK6Jtf2BHZTCzsJF/view",
+      "icon": "icons/finals-week.png",
+      "executable": "CopyGirls.exe"
     }
   ],
   "emulators": [
