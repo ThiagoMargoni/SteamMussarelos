@@ -231,6 +231,20 @@
       "download": "https://drive.google.com/file/d/1Y9whADWtA-W59a11aK6Jtf2BHZTCzsJF/view",
       "icon": "icons/finals-week.png",
       "executable": "CopyGirls.exe"
+    },
+    {
+      "name": "PICO PARK",
+      "version": "11.11.2026",
+      "download": "https://drive.google.com/file/d/1nj3rLKySHmwnEuuu4e1ZTn9B7OSV4_wI/view",
+      "icon": "icons/pico-park.png",
+      "executable": "pico_park.exe"
+    },
+    {
+      "name": "PICO PARK 2",
+      "version": "1.1.5",
+      "download": "https://drive.google.com/file/d/1Q0osSbx7vrmS3YnpUjQasLPS6gVfSdZC/view",
+      "icon": "icons/pico-park-2.png",
+      "executable": "pico_park_2.exe"
     }
   ],
   "emulators": [
