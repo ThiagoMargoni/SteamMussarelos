@@ -206,10 +206,19 @@
     },
     {
       "name": "Shift at Midnight",
-      "version": "1.0.3",
-      "download": "https://drive.google.com/file/d/1GVhmAbYm5kxyYlD88C3T2dpYufWcbij1/view",
+      "version": "1.0.4",
+      "download": "https://drive.google.com/file/d/1h227ZJ4AnEki72prYOjk0HjvNG25VEp0/view",
       "icon": "icons/shift-at-midnight.png",
-      "executable": "ShiftAtMidnight.exe"
+      "executable": "ShiftAtMidnight.exe",
+      "mods": {
+        "folderPath": "BepInEx/plugins",
+        "included": [
+          {
+            "name": "Shift More Players",
+            "filename": "ShiftMorePlayers.dll"
+          }
+        ]
+      }
     },
     {
       "name": "Content Warning",
