@@ -254,6 +254,27 @@
       "download": "https://drive.google.com/file/d/1Q0osSbx7vrmS3YnpUjQasLPS6gVfSdZC/view",
       "icon": "icons/pico-park-2.png",
       "executable": "pico_park_2.exe"
+    },
+    {
+      "name": "Core Keeper",
+      "version": "1.3.1.1",
+      "download": "https://drive.google.com/file/d/1rJyn0QKP4Pm7Wd4_7fgBuYD4mUzJcY3u/view",
+      "icon": "icons/core-keeper.png",
+      "executable": "CoreKeeper.exe"
+    },
+    {
+      "name": "Moon Sweepers",
+      "version": "1.0.5",
+      "download": "https://drive.google.com/file/d/1YIocSTTLC9mzeODSXaGf8bDQ-vtN4PZI/view",
+      "icon": "icons/moon-sweepers.png",
+      "executable": "MoonSweepers.exe"
+    },
+    {
+      "name": "CRACK",
+      "version": "1.1.29",
+      "download": "https://drive.google.com/file/d/1mY0t-MS2ztPAolmeBccAft90I0zld8lI/view",
+      "icon": "icons/crack.png",
+      "executable": "CRACK.exe"
     }
   ],
   "emulators": [
