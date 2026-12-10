@@ -275,6 +275,41 @@
       "download": "https://drive.google.com/file/d/1mY0t-MS2ztPAolmeBccAft90I0zld8lI/view",
       "icon": "icons/crack.png",
       "executable": "CRACK.exe"
+    },
+    {
+      "name": "Coral Island",
+      "version": "1.4.1250",
+      "download": "https://drive.google.com/file/d/1G6X3vX4YRpiKrPlV5lDQh10o3KGyH36p/view",
+      "icon": "icons/coral-island.png",
+      "executable": "ProjectCoral/Binaries/Win64/ProjectCoral-Win64-Shipping.exe"
+    },
+    {
+      "name": "Just Volleyball",
+      "version": "1.0.6",
+      "download": "https://drive.google.com/file/d/12Xofe47hM42YOG38m-699UNM_cqnN4j-/view",
+      "icon": "icons/just-volleyball.png",
+      "executable": "volleyball.exe"
+    },
+    {
+      "name": "Over The Hill",
+      "version": "26.10.14",
+      "download": "https://drive.google.com/file/d/1nGzenQWttk9mJ3swlL9ajl10-6fD7s8M/view",
+      "icon": "icons/over-the-hill.png",
+      "executable": "over the hill.exe"
+    },
+    {
+      "name": "The One Fish",
+      "version": "0.8.3.4",
+      "download": "https://drive.google.com/file/d/1YIyKnCymI8Bypvbn_p9K6ClQEkpK2Pz-/view",
+      "icon": "icons/the-one-fish.png",
+      "executable": "The One Fish.exe"
+    },
+    {
+      "name": "Werewolf Party",
+      "version": "14.11.2024",
+      "download": "https://drive.google.com/file/d/18FyMFXG0SrL8cEQFMmIFzrgcHFiuL63p/view",
+      "icon": "icons/werewolf-party.png",
+      "executable": "Werewolf Party.exe"
     }
   ],
   "emulators": [
