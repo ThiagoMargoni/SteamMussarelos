@@ -256,6 +256,13 @@
       "executable": "pico_park_2.exe"
     },
     {
+      "name": "SONIC PICO PARK",
+      "version": "1.0.2",
+      "download": "https://drive.google.com/file/d/13txklW3udpm1VYA9BF7HTZ0XZzNaJJcY/view",
+      "icon": "icons/sonic-pico-park.png",
+      "executable": "sonic_pico_park.exe"
+    },
+    {
       "name": "Core Keeper",
       "version": "1.3.1.1",
       "download": "https://drive.google.com/file/d/1rJyn0QKP4Pm7Wd4_7fgBuYD4mUzJcY3u/view",
