@@ -317,6 +317,13 @@
       "download": "https://drive.google.com/file/d/18FyMFXG0SrL8cEQFMmIFzrgcHFiuL63p/view",
       "icon": "icons/werewolf-party.png",
       "executable": "Werewolf Party.exe"
+    },
+    {
+      "name": "Chained Together",
+      "version": "1.8.2",
+      "download": "https://drive.google.com/file/d/1yYE8JTNKuwVNLfMMbuoWXWstOAnAiJwv/view",
+      "icon": "icons/chained-together.png",
+      "executable": "ChainedTogether.exe"
     }
   ],
   "emulators": [
